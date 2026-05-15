@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Form</class>
+ <widget class="QWidget" name="Form">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>631</width>
+    <height>495</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <widget class="QPushButton" name="btnProdaja">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>120</y>
+     <width>251</width>
+     <height>51</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>12</pointsize>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+    background-color: #f0f0f0;
+    color: black;
+}
+
+QPushButton:hover {
+    background-color: #f0f0f0;
+	color: blue;
+}</string>
+   </property>
+   <property name="text">
+    <string>PRODAJA</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btnPocetakDana">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>200</y>
+     <width>251</width>
+     <height>51</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>12</pointsize>
+     <bold>false</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+    background-color: #f0f0f0;
+    color: black;
+}
+
+QPushButton:hover {
+    background-color: #f0f0f0;
+	color: blue;
+}</string>
+   </property>
+   <property name="text">
+    <string>POČETAK DANA</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btnKrajDana">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>270</y>
+     <width>251</width>
+     <height>51</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>12</pointsize>
+     <bold>false</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+    background-color: #f0f0f0;
+    color: black;
+}
+
+QPushButton:hover {
+    background-color: #f0f0f0;
+	color: blue;
+}</string>
+   </property>
+   <property name="text">
+    <string>KRAJ DANA</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btnKrajRada">
+   <property name="geometry">
+    <rect>
+     <x>190</x>
+     <y>410</y>
+     <width>251</width>
+     <height>51</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>12</pointsize>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+    background-color: #f0f0f0;
+    color: red;
+}
+
+QPushButton:hover {
+    background-color: #f0f0f0;
+	color: blue;
+}</string>
+   </property>
+   <property name="text">
+    <string>KRAJ RADA</string>
+   </property>
+   <property name="autoDefault">
+    <bool>false</bool>
+   </property>
+   <property name="default">
+    <bool>false</bool>
+   </property>
+   <property name="flat">
+    <bool>false</bool>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btnPresekStanja">
+   <property name="geometry">
+    <rect>
+     <x>330</x>
+     <y>200</y>
+     <width>251</width>
+     <height>51</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>12</pointsize>
+     <bold>false</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+    background-color: #f0f0f0;
+    color: black;
+}
+
+QPushButton:hover {
+    background-color: #f0f0f0;
+	color: blue;
+}</string>
+   </property>
+   <property name="text">
+    <string>PRESEK STANJA - X</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btnPijavaKonobara">
+   <property name="geometry">
+    <rect>
+     <x>330</x>
+     <y>120</y>
+     <width>251</width>
+     <height>51</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>12</pointsize>
+     <bold>false</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+    background-color: #f0f0f0;
+    color:  rgb(0, 0, 127);;
+}
+
+QPushButton:hover {
+    background-color: #f0f0f0;
+	color: blue;
+}</string>
+   </property>
+   <property name="text">
+    <string>PRIJAVA KONOBARA</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="lblNazivFirme">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>30</y>
+     <width>550</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>16</pointsize>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">color: rgb(255, 255, 255);
+background-color: rgb(193, 193, 161);</string>
+   </property>
+   <property name="text">
+    <string>Caffe - Igraonica  &quot;BIEN&quot;</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignmentFlag::AlignCenter</set>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btnAdministracija">
+   <property name="geometry">
+    <rect>
+     <x>330</x>
+     <y>270</y>
+     <width>251</width>
+     <height>51</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>12</pointsize>
+     <bold>false</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+    background-color: #f0f0f0;
+    color: black;
+}
+
+QPushButton:hover {
+    background-color: #f0f0f0;
+	color: blue;
+}</string>
+   </property>
+   <property name="text">
+    <string>ADMINISTRACIJA</string>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
