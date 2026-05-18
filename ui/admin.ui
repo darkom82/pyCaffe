@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ui version="4.0">
+ <class>frmAdministracija</class>
+ <widget class="QWidget" name="frmAdministracija">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>720</width>
+    <height>760</height>
+   </rect>
+  </property>
+
+  <property name="windowTitle">
+   <string>Caffe POS - Administracija</string>
+  </property>
+
+  <property name="styleSheet">
+   <string notr="true"><![CDATA[
+QWidget {
+    background-color: #1e1f2b;
+    color: white;
+    font-family: "Segoe UI";
+}
+
+QPushButton {
+background-color: #2c2f48;
+color: white;
+border: 1px solid #3d4263;
+border-radius: 14px;
+font-size: 16px;
+font-weight: bold;
+padding: 14px;
+}
+
+QPushButton:hover {
+background-color: #40456b;
+border: 1px solid #5d6496;
+}
+
+QPushButton:pressed {
+background-color: #191b2b;
+}
+
+QPushButton#btnIzlaz,
+QPushButton#btnResetZaliha,
+QPushButton#btnPromenaLozinke {
+color: #ff5c5c;
+}
+
+QLabel#lblNaslov {
+font-size: 28px;
+font-weight: bold;
+color: white;
+padding: 10px;
+}
+
+QFrame#headerFrame {
+background-color: #2a2d44;
+border-radius: 18px;
+}
+]]></string> </property>
+
+  <layout class="QVBoxLayout" name="verticalLayout">
+
+   <property name="spacing">
+    <number>14</number>
+   </property>
+
+   <property name="leftMargin">
+    <number>18</number>
+   </property>
+
+   <property name="topMargin">
+    <number>18</number>
+   </property>
+
+   <property name="rightMargin">
+    <number>18</number>
+   </property>
+
+   <property name="bottomMargin">
+    <number>18</number>
+   </property>
+
+   <item>
+    <widget class="QFrame" name="headerFrame">
+     <layout class="QHBoxLayout" name="horizontalLayout">
+      <item>
+       <widget class="QLabel" name="lblNaslov">
+        <property name="text">
+         <string>ADMINISTRACIJA</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+
+   <item>
+    <layout class="QGridLayout" name="gridLayout">
+
+```
+ <property name="horizontalSpacing">
+  <number>14</number>
+ </property>
+
+ <property name="verticalSpacing">
+  <number>14</number>
+ </property>
+
+ <item row="0" column="0">
+  <widget class="QPushButton" name="btnArtikli">
+   <property name="text">
+    <string>ARTIKLI</string>
+   </property>
+  </widget>
+ </item>
+
+ <item row="0" column="1">
+  <widget class="QPushButton" name="btnKonobari">
+   <property name="text">
+    <string>KONOBARI</string>
+   </property>
+  </widget>
+ </item>
+
+ <item row="0" column="2">
+  <widget class="QPushButton" name="btnStampaCenovnika">
+   <property name="text">
+    <string>ŠTAMPA CENOVNIKA</string>
+   </property>
+  </widget>
+ </item>
+
+ <item row="1" column="0">
+  <widget class="QPushButton" name="btnGrupeArtikala">
+   <property name="text">
+    <string>GRUPE ARTIKALA</string>
+   </property>
+  </widget>
+ </item>
+
+ <item row="1" column="1">
+  <widget class="QPushButton" name="btnJediniceMere">
+   <property name="text">
+    <string>JEDINICE MERE</string>
+   </property>
+  </widget>
+ </item>
+
+ <item row="1" column="2">
+  <widget class="QPushButton" name="btnStampaSastavnica">
+   <property name="text">
+    <string>ŠTAMPA SASTAVNICA</string>
+   </property>
+  </widget>
+ </item>
+
+ <item row="2" column="0">
+  <widget class="QPushButton" name="btnUlazRobe">
+   <property name="text">
+    <string>ULAZ ROBE</string>
+   </property>
+  </widget>
+ </item>
+
+ <item row="2" column="1">
+  <widget class="QPushButton" name="btnOtpisRobe">
+   <property name="text">
+    <string>OTPIS ROBE</string>
+   </property>
+  </widget>
+ </item>
+
+ <item row="2" column="2">
+  <widget class="QPushButton" name="btnProdajaPeriod">
+   <property name="text">
+    <string>PRODAJA OD-DO</string>
+   </property>
+  </widget>
+ </item>
+
+ <item row="3" column="0">
+  <widget class="QPushButton" name="btnStanjeRobe">
+   <property name="text">
+    <string>STANJE ROBE</string>
+   </property>
+  </widget>
+ </item>
+
+ <item row="3" column="1">
+  <widget class="QPushButton" name="btnRezervacije">
+   <property name="text">
+    <string>REZERVACIJE</string>
+   </property>
+  </widget>
+ </item>
+
+ <item row="3" column="2">
+  <widget class="QPushButton" name="btnNabavkaPeriod">
+   <property name="text">
+    <string>NABAVKA OD-DO</string>
+   </property>
+  </widget>
+ </item>
+
+ <item row="4" column="0">
+  <widget class="QPushButton" name="btnZaliheMaterijala">
+   <property name="text">
+    <string>ZALIHE MATERIJALA</string>
+   </property>
+  </widget>
+ </item>
+
+ <item row="4" column="1">
+  <widget class="QPushButton" name="btnIzdateFakture">
+   <property name="text">
+    <string>IZDATE FAKTURE</string>
+   </property>
+  </widget>
+ </item>
+
+ <item row="4" column="2">
+  <widget class="QPushButton" name="btnDPU">
+   <property name="text">
+    <string>DPU</string>
+   </property>
+  </widget>
+ </item>
+
+ <item row="5" column="0">
+  <widget class="QPushButton" name="btnRadniNalozi">
+   <property name="text">
+    <string>RADNI NALOZI</string>
+   </property>
+  </widget>
+ </item>
+
+ <item row="5" column="1">
+  <widget class="QPushButton" name="btnPartneri">
+   <property name="text">
+    <string>PARTNERI</string>
+   </property>
+  </widget>
+ </item>
+
+ <item row="5" column="2">
+  <widget class="QPushButton" name="btnResetZaliha">
+   <property name="text">
+    <string>RESET ZALIHA</string>
+   </property>
+  </widget>
+ </item>
+
+ <item row="6" column="0">
+  <widget class="QPushButton" name="btnDnevniIzvestaji">
+   <property name="text">
+    <string>DNEVNI IZVEŠTAJI</string>
+   </property>
+  </widget>
+ </item>
+
+ <item row="6" column="1">
+  <widget class="QPushButton" name="btnTroskoviPeriod">
+   <property name="text">
+    <string>TROŠKOVI OD-DO</string>
+   </property>
+  </widget>
+ </item>
+
+ <item row="6" column="2">
+  <widget class="QPushButton" name="btnPromenaLozinke">
+   <property name="text">
+    <string>PROMENA LOZINKE</string>
+   </property>
+  </widget>
+ </item>
+
+ <item row="7" column="0">
+  <widget class="QPushButton" name="btnTroskovi">
+   <property name="text">
+    <string>TROŠKOVI</string>
+   </property>
+  </widget>
+ </item>
+
+ <item row="7" column="1">
+  <widget class="QPushButton" name="btnIzdatiRacuni">
+   <property name="text">
+    <string>IZDATI RAČUNI</string>
+   </property>
+  </widget>
+ </item>
+
+ <item row="7" column="2">
+  <widget class="QPushButton" name="btnIzlaz">
+   <property name="text">
+    <string>IZLAZ</string>
+   </property>
+  </widget>
+ </item>
+
+ <item row="8" column="1">
+  <widget class="QPushButton" name="btnPregledPorudzbina">
+   <property name="text">
+    <string>PREGLED PORUDŽBINA</string>
+   </property>
+  </widget>
+ </item>
+
+</layout>
+```
+
+   </item>
+
+  </layout>
+ </widget>
+
+ <resources/>
+ <connections/>
+</ui>
