@@ -1,55 +1,18 @@
-from PySide6.QtWidgets import QApplication, QTableWidgetItem
+from PySide6.QtWidgets import QApplication
 from PySide6.QtUiTools import QUiLoader
 from PySide6.QtCore import QFile
-import psycopg2
+from admin import create_admin_window
+from operateri import (
+    create_operateri_window,
+    popuni_operatera_iz_reda,
+    reset_operater_forme,
+    snimi_operatera,
+    obrisi_operatera,
+)
 
 app = QApplication([])
 
 loader = QUiLoader()
-
-# Konfiguracija baze podataka
-DB_CONFIG = {
-    'host': 'localhost',
-    'port': '5432',
-    'database': 'caffe_pos',
-    'user': 'postgres',
-    'password': 'Dared79m.'
-}
-
-
-def ucitaj_operatere_u_tabelu(table_widget):
-    """Učitava operatere iz PostgreSQL baze i popunjava QTableWidget"""
-    try:
-        # Konekcija na bazu
-        conn = psycopg2.connect(**DB_CONFIG)
-        cursor = conn.cursor()
-        
-        # Učitaj podatke iz tabele
-        cursor.execute("SELECT * FROM operater")
-        rows = cursor.fetchall()
-        
-        # Dobij imena kolona
-        column_names = [desc[0] for desc in cursor.description]
-        
-        # Postavi broj kolona
-        table_widget.setColumnCount(len(column_names))
-        table_widget.setHorizontalHeaderLabels(column_names)
-        
-        # Popuni tabelu sa podacima
-        table_widget.setRowCount(len(rows))
-        for row_idx, row_data in enumerate(rows):
-            for col_idx, value in enumerate(row_data):
-                table_widget.setItem(row_idx, col_idx, QTableWidgetItem(str(value)))
-        
-        cursor.close()
-        conn.close()
-        
-        print(f"Učitano {len(rows)} operatera")
-        
-    except psycopg2.Error as e:
-        print(f"Greška pri konekciji na bazu: {e}")
-        table_widget.setItem(0, 0, QTableWidgetItem(f"Greška: {e}"))
-
 
 # Globalne varijable za prozore
 login_window = None
@@ -115,17 +78,7 @@ def otvori_administraciju():
     if main_menu_window:
         main_menu_window.hide()
 
-    ui_file = QFile("ui/admin.ui")
-    ui_file.open(QFile.ReadOnly)
-
-    admin_window = loader.load(ui_file)
-    ui_file.close()
-
-    if hasattr(admin_window, 'btnIzlaz'):
-        admin_window.btnIzlaz.clicked.connect(zatvori_administraciju)
-    if hasattr(admin_window, 'btnKonobari'):
-        admin_window.btnKonobari.clicked.connect(otvori_operatere)
-
+    admin_window = create_admin_window(loader, zatvori_administraciju, otvori_operatere)
     admin_window.show()
 
 
@@ -136,19 +89,7 @@ def otvori_operatere():
     if admin_window:
         admin_window.hide()
 
-    ui_file = QFile("ui/operateri.ui")
-    ui_file.open(QFile.ReadOnly)
-
-    operatori_window = loader.load(ui_file)
-    ui_file.close()
-
-    if hasattr(operatori_window, 'btnBack'):
-        operatori_window.btnBack.clicked.connect(zatvori_operatere)
-    
-    # Učitaj podatke u tabelu
-    if hasattr(operatori_window, 'tblOperateri'):
-        ucitaj_operatere_u_tabelu(operatori_window.tblOperateri)
-
+    operatori_window = create_operateri_window(loader, zatvori_operatere, zatvori_operatere)
     operatori_window.show()
 
 
